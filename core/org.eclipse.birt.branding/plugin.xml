@@ -6,14 +6,14 @@
           point="org.eclipse.core.runtime.products">
        <product
              application="org.eclipse.ui.ide.workbench"
-             name="СБСОФТ Дизайнер">
+             name="Дизайнер отчетов">
           <property
                 name="windowImages"
                 value="images/p16.png,images/p32.png,images/p48.png,images/p64.png,images/p128.png,images/p256.png">
           </property>
           <property
                 name="aboutText"
-                value="СБСОФТ Дизайнер: Инструмент создания отчетов для бизнес-аналитики&#x0A;&#x0A;С помощью СБСОФТ дизайнера  вы можете создавать визуализации данных, информационные панели и отчеты&#x0A;&#x0A;&#x0A;СБСОФТ Дизайнер построен на базе open source проекта BIRT&#x0A;&#x0A;- Website https://sbsoft.ru&#x0A;- Source: https://github.com/eclipse-birt/birt">
+                value="Дизайнер отчетов: Инструмент создания отчетов для бизнес-аналитики&#x0A;&#x0A;С помощью Дизайнера отчетов  вы можете создавать визуализации данных, информационные панели и отчеты&#x0A;&#x0A;&#x0A;Дизайнер отчетов построен на базе open source проекта BIRT&#x0A;&#x0A;- Website https://sbsoft.ru&#x0A;- Source: https://github.com/eclipse-birt/birt">
           </property>
           <property
                 name="aboutImage"
@@ -21,7 +21,7 @@
           </property>
           <property
                 name="appName"
-                value="СБСОФТ Дизайнер">
+                value="Дизайнер отчетов">
           </property>
        </product>
     </extension>
